@@ -1,128 +1,77 @@
 <div align="center">
 
-# Yusuf Kamhi
+# Hi, I'm Yusuf 👋
 
-### Software Project Manager · Software Development Manager · AI-Driven Software Delivery
-
-12 years leading delivery and engineering teams, built on 30+ years in software.<br/>
-I take enterprise software from requirements to production, mostly in logistics, customs and foreign-trade technology.
-
-<br/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=850&lines=END-TO-END+ENTERPRISE+SOFTWARE+DELIVERY;SOFTWARE+DEVELOPMENT+MANAGEMENT;MULTI-AGENT+AI+IN+THE+SDLC;CUSTOMS+%26+LOGISTICS+TECHNOLOGY)](https://github.com/DenverCoder1/readme-typing-svg)
+**Software delivery lead who still writes code.**<br/>
+I've spent 30+ years building enterprise software, mostly customs and logistics systems,<br/>
+and these days I'm most interested in one question: *how do engineering teams work well with AI agents?*
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-yusufkamhi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yusufkamhi)
-[![Email](https://img.shields.io/badge/Email-yusufkamhi%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yusufkamhi@gmail.com)
-![Location](https://img.shields.io/badge/Istanbul-TR%20%C2%B7%20EU%20work%20authorized-1F2937?style=for-the-badge&logo=googlemaps&logoColor=white)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-yusufkamhi-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yusufkamhi)
+[![Email](https://img.shields.io/badge/Email-yusufkamhi%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:yusufkamhi@gmail.com)
+![Location](https://img.shields.io/badge/İstanbul-TR%20·%20EU-1F2937?style=flat-square&logo=googlemaps&logoColor=white)
 
 </div>
 
 ---
 
-## 📊 At a Glance
+### 🔭 Right now
+
+- Exploring **multi-agent workflows in the SDLC**: task-specific agents for specs, coding and code review, connected to real tools through **MCP servers**
+- Thinking about where the **human checkpoints** belong, so speed doesn't cost quality, architecture or maintainability
+- Open to **software leadership roles** and advisory work
+
+---
+
+### 🤖 How I use AI in delivery
+
+```text
+Issue → Analysis → Spec → Architecture → Code → Review → Test → Docs → Release
+          └──────── AI agents do the heavy lifting ────────┘
+                 👤 humans decide at every key checkpoint
+```
+
+At WiseTech Global we worked this way with **GitHub Copilot (Claude)**: separate agents for specs, coding and review, connected to company tools via MCP servers.
+Funny thing: "agents" aren't new to me. Back in 2014–2018 I ran a TÜBİTAK-funded R&D project on **agent-based BPM** for ship agencies.
+
+---
+
+### 💡 What I care about
+
+- **Ship it, then support it.** A feature isn't done at go-live; it's done when the customer stops calling.
+- **Leads should be able to read the code.** I still take the hardest parts myself and review designs.
+- **Legacy isn't a dirty word.** Most of my career has been modernizing systems people depend on every day.
+- **Domain knowledge wins.** Knowing how a customs declaration actually flows beats any framework.
+
+---
+
+### 🛠️ Tools I work with
 
 <div align="center">
 
-<img src="assets/at-a-glance-dark.svg" width="100%" alt="12 years leading teams · 30+ years in software · 25+ products & modules · 2 master's degrees: MBA & MSc" />
+<img src="https://skillicons.dev/icons?i=cs,dotnet,azure,github,git,visualstudio,vscode" alt="C#, .NET, Azure, GitHub, Git, Visual Studio, VS Code" />
+
+![SQL Server](https://img.shields.io/badge/SQL%20Server-T--SQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Progress](https://img.shields.io/badge/Progress-OpenEdge%20ABL-7A1F85?style=flat-square)
+![Azure DevOps](https://img.shields.io/badge/Azure-DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
+![Integration](https://img.shields.io/badge/REST%20·%20SOAP%20·%20EDI%20·%20XML-3B82F6?style=flat-square)
+![Copilot](https://img.shields.io/badge/GitHub%20Copilot-Claude-000000?style=flat-square&logo=githubcopilot&logoColor=white)
 
 </div>
 
 ---
 
-## ⚡ What I Do
+### 🚢 A bit of background
 
-I lead software delivery between **engineering and business**: scoping, team building, Agile execution, release and support. I grew from the code up, from support and development to management, and I stay close enough to the code to review designs and set engineering standards.
+28 years in the same ecosystem: from developer at **Ulukom** (Turkey's customs & logistics software provider) to project manager, then through its acquisition by **WiseTech Global**, localizing CargoWise customs modules for Türkiye.
+Along the way: MSc in Computer & Information Engineering, an MBA, a philosophy degree, and roles as TÜBİTAK mentor, registered European Commission expert and registered court IT expert (bilirkişi).
 
-* 🚀 **End-to-end delivery**: scope, estimation, planning, risk, releases, go-lives and customer escalations
-* 👥 **Team leadership**: developers, analysts and testers across parallel projects; hiring, mentoring and 1:1 coaching
-* 📋 **Requirements to specification**: request analysis, technical specifications, and hands-on help on the most complex parts when needed
-* 🧱 **Engineering quality**: architecture and coding standards, code reviews, Scrum, TDD and CI/CD in daily delivery
-* 🤖 **AI-driven engineering**: AI agents across the whole workflow, with human-in-the-loop checkpoints at key decisions
-* 🔗 **Integration**: REST, SOAP, EDI, XML, banking (MT940), ERP and global trade networks
-* 🚢 **Customs & logistics domain**: customs clearance, transit (NCTS), e-Manifest, bonded warehouse, e-Invoicing
-
----
-
-## 💼 Experience
-
-**WiseTech Global** · Software Project Manager & Technical Team Lead · *2018 – 2026*<br/>
-Owned 2 parallel projects and led a 6-person team of developers, analysts and testers, delivering customs modules: Customs Declaration, Summary Declaration, e-Birlik (exporters' associations), eCommerce, NCTS Transit, Global Manifest and e-Trade. Key project: the Customs Declaration & Global Manifest integration linking Turkish customs to CargoWise. Bridged the 2018 acquisition of Ulukom into WiseTech's global product line.
-
-**Ulukom** · Software Project Manager · *2014 – 2018*<br/>
-Turkey's customs & logistics software provider serving 800 customers. Built and led an 8-person development team across 7–8 parallel projects. Ran two TÜBİTAK-TEYDEB 1507 projects (Agent-Based BPM for Ship Agencies; Vehicle Routing & Shipment Planning) plus KOSGEB-funded R&D at İTÜ Technopark, all completed successfully. Delivered a cloud-based 3PL logistics management system and led the migration from Progress OpenEdge to a multi-UI low-code platform.
-
-**Ulukom** · Developer → Senior Software Engineer · *1998 – 2014*<br/>
-Technical lead for e-Invoice / e-Archive / e-Ledger web services, NCTS transit and express cargo customs declarations; built integrations with INTTRA, Traxon, E-AWB, EurTradeNet, Logo and Univera ERP. On-site at Peugeot Turkey HQ (2002 – 2006) leading localization projects.
-
----
-
-## 🤖 AI in Software Delivery
-
-From TÜBİTAK-funded **agent-based R&D** to **multi-agent AI workflows** in production delivery. I use AI across the whole workflow, not only as an autocomplete:
-
-**Issue definition → Analysis → Specification → Architecture → Coding → Code review → Testing → Documentation → Delivery**
-
-`GitHub Copilot` · `Claude` · `GPT` · `Gemini` · `Multi-agent workflows` · `AI code review` · `Human-in-the-loop`
-
-> **The goal: more engineering leverage, with humans in control of quality, architecture and maintainability.**
-
----
-
-## 🛠️ Technology
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=cs" width="48" height="48" alt="C#" title="C#" />
-<img src="https://skillicons.dev/icons?i=dotnet" width="48" height="48" alt=".NET" title=".NET" />
-<img src="assets/mssql.svg" width="48" height="48" alt="SQL Server" title="SQL Server" />
-<img src="assets/progress-openedge.svg" width="48" height="48" alt="Progress OpenEdge" title="Progress OpenEdge" />
-<img src="https://skillicons.dev/icons?i=azure" width="48" height="48" alt="Azure" title="Azure" />
-<img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" title="GitHub" />
-<img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" title="Git" />
-<img src="https://skillicons.dev/icons?i=postman" width="48" height="48" alt="Postman" title="Postman" />
-<img src="https://skillicons.dev/icons?i=visualstudio" width="48" height="48" alt="Visual Studio" title="Visual Studio" />
-<img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code" title="VS Code" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Progress-OpenEdge%20%2F%20ABL-7A1F85?style=for-the-badge&logo=progress&logoColor=white" alt="Progress OpenEdge / ABL" />
-<img src="https://img.shields.io/badge/Azure-DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps" />
-<img src="https://img.shields.io/badge/Integration-REST%20%2F%20SOAP%20%2F%20WSDL-3B82F6?style=for-the-badge" alt="REST / SOAP / WSDL" />
-<img src="https://img.shields.io/badge/Data-EDI%20%2F%20XML%20%2F%20MT940-2563EB?style=for-the-badge" alt="EDI / XML / MT940" />
-<img src="https://img.shields.io/badge/Agile-Scrum%20%2F%20TDD%20%2F%20CI%2FCD-16A34A?style=for-the-badge" alt="Agile: Scrum / TDD / CI/CD" />
-
-</div>
-
----
-
-## 🎓 Education & Expert Roles
-
-* **MBA**, İstanbul University
-* **MSc**, Computer & Information Engineering, Sakarya University
-* Bachelor's degrees in Management Information Systems, Business Administration and Philosophy; associate degrees in Computer Programming and Information Management
-* **TÜBİTAK-TEYDEB**: Business Development Mentor, selected and assigned in the BİGG+ program *(2020 – present)*
-* **European Commission**: Registered External Expert, Horizon 2020 expert database *(2014 – present)*
-* **İstanbul Justice Commission**: Registered IT Expert Witness (Bilirkişi) *(2013)*
-
----
-
-## 📌 Areas of Interest
-
-`AI Engineering` · `Software Delivery Management` · `Engineering Leadership` · `Digital Transformation`
-
-`Enterprise Integration` · `Legacy Modernization` · `Logistics Technology` · `Customs Systems`
+📄 Full career details are on [LinkedIn](https://www.linkedin.com/in/yusufkamhi).
 
 ---
 
 <div align="center">
-
-### Open to software leadership roles and advisory engagements.
-
-🇹🇷 Turkish (native) · 🇬🇧 English (professional)
-
-<br/>
 
 <img src="https://raw.githubusercontent.com/YusufKamhi/YusufKamhi/output/github-snake-dark.svg" width="85%" alt="Contribution snake animation" />
 
