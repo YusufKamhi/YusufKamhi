@@ -26,11 +26,10 @@ and these days I'm most interested in one question: *how do engineering teams wo
 
 ### 🤖 How I use AI in delivery
 
-```text
-Issue → Analysis → Spec → Architecture → Code → Review → Test → Docs → Release
-          └──────── AI agents do the heavy lifting ────────┘
-                 👤 humans decide at every key checkpoint
-```
+**Issue → Analysis → Spec → Architecture → Code → Review → Test → Docs → Release**
+
+- 🤖 AI agents do the heavy lifting across the flow
+- 👤 Humans decide at every key checkpoint
 
 At WiseTech Global we worked this way with **GitHub Copilot (Claude)**: separate agents for specs, coding and review, connected to company tools via MCP servers.
 Funny thing: "agents" aren't new to me. Back in 2014–2018 I ran a TÜBİTAK-funded R&D project on **agent-based BPM** for ship agencies.
@@ -68,11 +67,3 @@ Funny thing: "agents" aren't new to me. Back in 2014–2018 I ran a TÜBİTAK-fu
 Along the way: MSc in Computer & Information Engineering, an MBA, a philosophy degree, and roles as TÜBİTAK mentor, registered European Commission expert and registered court IT expert (bilirkişi).
 
 📄 Full career details are on [LinkedIn](https://www.linkedin.com/in/yusufkamhi).
-
----
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/YusufKamhi/YusufKamhi/output/github-snake-dark.svg" width="85%" alt="Contribution snake animation" />
-
-</div>
